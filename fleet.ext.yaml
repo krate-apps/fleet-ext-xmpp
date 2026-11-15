@@ -1,0 +1,19 @@
+schema: 1
+id: org.fleet.xmpp
+name: XMPP
+description: Notify an XMPP contact when a download finishes.
+version: 1.0.0
+api: ">=1.0.0 <2.0.0"
+engines:
+  - rtorrent
+capabilities:
+  - storage.read
+  - storage.write
+  - torrents.read
+frontend:
+  type: declarative
+  entry: ui/extension.json
+backend:
+  type: process
+  executable: bin/xmpp-worker
+  protocol: jsonrpc-2

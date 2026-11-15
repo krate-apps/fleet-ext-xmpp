@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "extensionId": "org.fleet.xmpp",
+  "pages": [
+    {
+      "id": "notify",
+      "title": "XMPP",
+      "route": "/ext/org.fleet.xmpp/notify"
+    }
+  ],
+  "actions": [
+    {
+      "id": "test-message",
+      "label": "Send test message",
+      "target": "global",
+      "primary": true
+    },
+    {
+      "id": "scan-now",
+      "label": "Scan now",
+      "target": "global"
+    }
+  ],
+  "panels": [
+    {
+      "id": "xmpp-settings",
+      "title": "XMPP",
+      "placement": "settings"
+    }
+  ],
+  "forms": [
+    {
+      "id": "xmpp-settings",
+      "title": "XMPP notifications",
+      "fields": [
+        {
+          "name": "enabled",
+          "label": "Enabled",
+          "kind": "boolean",
+          "help": "Master switch for this worker."
+        },
+        {
+          "name": "jid",
+          "label": "Account JID",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "password",
+          "label": "Password (leave blank to keep)",
+          "kind": "text"
+        },
+        {
+          "name": "clearPassword",
+          "label": "Clear stored password",
+          "kind": "boolean"
+        },
+        {
+          "name": "to",
+          "label": "Recipient JID",
+          "kind": "text",
+          "required": true,
+          "placeholder": "/data/new"
+        },
+        {
+          "name": "host",
+          "label": "Server host (optional)",
+          "kind": "text"
+        },
+        {
+          "name": "port",
+          "label": "Server port (0 = 5222)",
+          "kind": "number"
+        },
+        {
+          "name": "useTLS",
+          "label": "Use TLS",
+          "kind": "boolean"
+        },
+        {
+          "name": "intervalSec",
+          "label": "Scan interval (seconds)",
+          "kind": "number",
+          "required": true,
+          "help": "How often the worker wakes up.",
+          "placeholder": "60",
+          "advanced": true
+        },
+        {
+          "name": "message",
+          "label": "Message template ({name} {hash} {size})",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "description": "JID and password first; tune events and templates when you need them."
+    }
+  ]
+}
