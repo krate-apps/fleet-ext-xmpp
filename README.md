@@ -12,16 +12,51 @@
 </p>
 
 <p align="center">
+  <a href="#configuration">Configuration</a> ·
   <a href="#install">Install</a> ·
   <a href="https://github.com/krate-apps/fleet">Fleet</a> ·
   <a href="https://github.com/krate-apps/fleet-official-bucket">Official bucket</a> ·
   <a href="https://github.com/krate-apps/fleet-official-bucket/blob/main/extensions.md">All extensions</a> ·
   <a href="https://github.com/krate-apps/fleet/blob/main/docs/developer/create-extension.md">Create an extension</a>
+
 </p>
 
 ---
 
 <p align="center"><code>org.fleet.xmpp</code> · official Fleet extension · SDK worker package</p>
+
+
+<!-- fleet-config:start -->
+## Configuration
+
+Turn this extension **on/off** with **Extensions → Activate / Deactivate**. There is no separate Enabled checkbox in settings; Apply only saves options. After a Fleet host upgrade, use **Reload workers** if RPC returns `extension worker not active`.
+
+### Parameters
+
+#### XMPP notifications
+
+JID and password first; tune events and templates when you need them.
+
+| Parameter | Type | Required | Notes |
+| --- | --- | --- | --- |
+| Account JID (`jid`) | text | yes | — |
+| Password (leave blank to keep) (`password`) | text | no | — |
+| Clear stored password (`clearPassword`) | boolean | no | — |
+| Recipient JID (`to`) | text | yes | Placeholder: `/data/new` |
+| Server host (optional) (`host`) | text | no | — |
+| Server port (0 = 5222) (`port`) | number | no | — |
+| Use TLS (`useTLS`) | boolean | no | — |
+| Scan interval (seconds) (`intervalSec`) | number | yes | How often the worker wakes up. Placeholder: `60` Advanced (under More options). |
+| Message template ({name} {hash} {size}) (`message`) | text | yes | — |
+
+### Actions
+
+| Action | Notes |
+| --- | --- |
+| Send test message | Primary; Target: `global` |
+| Scan now | Target: `global` |
+
+<!-- fleet-config:end -->
 
 ## Install
 
