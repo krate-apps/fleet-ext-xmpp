@@ -1,0 +1,22 @@
+{
+  "actions.scan-now.label": "Scanner maintenant",
+  "actions.test-message.label": "Envoyer un message de test",
+  "forms.xmpp-settings.description": "JID and mot de passe first; tune events and templates quand you need them.",
+  "forms.xmpp-settings.fields.clearPassword.label": "Clear stored mot de passe",
+  "forms.xmpp-settings.fields.enabled.help": "Interrupteur principal de ce worker.",
+  "forms.xmpp-settings.fields.enabled.label": "Activé",
+  "forms.xmpp-settings.fields.host.label": "Serveur host (optionnel)",
+  "forms.xmpp-settings.fields.intervalSec.help": "Fréquence de réveil du worker.",
+  "forms.xmpp-settings.fields.intervalSec.label": "Scan intervalle (secondes)",
+  "forms.xmpp-settings.fields.intervalSec.placeholder": "60",
+  "forms.xmpp-settings.fields.jid.label": "Compte JID",
+  "forms.xmpp-settings.fields.message.label": "Modèle de message ({name} {hash} {size})",
+  "forms.xmpp-settings.fields.password.label": "Mot de passe (leave blank to keep)",
+  "forms.xmpp-settings.fields.port.label": "Serveur port (0 = 5222)",
+  "forms.xmpp-settings.fields.to.label": "JID destinataire",
+  "forms.xmpp-settings.fields.to.placeholder": "/data/new",
+  "forms.xmpp-settings.fields.useTLS.label": "Utiliser TLS",
+  "forms.xmpp-settings.title": "Notifications XMPP",
+  "pages.notify.title": "XMPP",
+  "panels.xmpp-settings.title": "XMPP"
+}

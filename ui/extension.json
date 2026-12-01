@@ -1,99 +1,99 @@
 {
-  "schema": 1,
+  "schema": 2,
   "extensionId": "org.fleet.xmpp",
   "pages": [
     {
       "id": "notify",
-      "title": "XMPP",
+      "title": "pages.notify.title",
       "route": "/ext/org.fleet.xmpp/notify"
     }
   ],
   "actions": [
     {
       "id": "test-message",
-      "label": "Send test message",
+      "label": "actions.test-message.label",
       "target": "global",
       "primary": true
     },
     {
       "id": "scan-now",
-      "label": "Scan now",
+      "label": "actions.scan-now.label",
       "target": "global"
     }
   ],
   "panels": [
     {
       "id": "xmpp-settings",
-      "title": "XMPP",
+      "title": "panels.xmpp-settings.title",
       "placement": "settings"
     }
   ],
   "forms": [
     {
       "id": "xmpp-settings",
-      "title": "XMPP notifications",
+      "title": "forms.xmpp-settings.title",
       "fields": [
         {
           "name": "enabled",
-          "label": "Enabled",
+          "label": "forms.xmpp-settings.fields.enabled.label",
           "kind": "boolean",
-          "help": "Master switch for this worker."
+          "help": "forms.xmpp-settings.fields.enabled.help"
         },
         {
           "name": "jid",
-          "label": "Account JID",
+          "label": "forms.xmpp-settings.fields.jid.label",
           "kind": "text",
           "required": true
         },
         {
           "name": "password",
-          "label": "Password (leave blank to keep)",
+          "label": "forms.xmpp-settings.fields.password.label",
           "kind": "text"
         },
         {
           "name": "clearPassword",
-          "label": "Clear stored password",
+          "label": "forms.xmpp-settings.fields.clearPassword.label",
           "kind": "boolean"
         },
         {
           "name": "to",
-          "label": "Recipient JID",
+          "label": "forms.xmpp-settings.fields.to.label",
           "kind": "text",
           "required": true,
-          "placeholder": "/data/new"
+          "placeholder": "forms.xmpp-settings.fields.to.placeholder"
         },
         {
           "name": "host",
-          "label": "Server host (optional)",
+          "label": "forms.xmpp-settings.fields.host.label",
           "kind": "text"
         },
         {
           "name": "port",
-          "label": "Server port (0 = 5222)",
+          "label": "forms.xmpp-settings.fields.port.label",
           "kind": "number"
         },
         {
           "name": "useTLS",
-          "label": "Use TLS",
+          "label": "forms.xmpp-settings.fields.useTLS.label",
           "kind": "boolean"
         },
         {
           "name": "intervalSec",
-          "label": "Scan interval (seconds)",
+          "label": "forms.xmpp-settings.fields.intervalSec.label",
           "kind": "number",
           "required": true,
-          "help": "How often the worker wakes up.",
-          "placeholder": "60",
+          "help": "forms.xmpp-settings.fields.intervalSec.help",
+          "placeholder": "forms.xmpp-settings.fields.intervalSec.placeholder",
           "advanced": true
         },
         {
           "name": "message",
-          "label": "Message template ({name} {hash} {size})",
+          "label": "forms.xmpp-settings.fields.message.label",
           "kind": "text",
           "required": true
         }
       ],
-      "description": "JID and password first; tune events and templates when you need them."
+      "description": "forms.xmpp-settings.description"
     }
   ]
 }

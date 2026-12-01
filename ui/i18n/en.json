@@ -1,0 +1,22 @@
+{
+  "actions.scan-now.label": "Scan now",
+  "actions.test-message.label": "Send test message",
+  "forms.xmpp-settings.description": "JID and password first; tune events and templates when you need them.",
+  "forms.xmpp-settings.fields.clearPassword.label": "Clear stored password",
+  "forms.xmpp-settings.fields.enabled.help": "Master switch for this worker.",
+  "forms.xmpp-settings.fields.enabled.label": "Enabled",
+  "forms.xmpp-settings.fields.host.label": "Server host (optional)",
+  "forms.xmpp-settings.fields.intervalSec.help": "How often the worker wakes up.",
+  "forms.xmpp-settings.fields.intervalSec.label": "Scan interval (seconds)",
+  "forms.xmpp-settings.fields.intervalSec.placeholder": "60",
+  "forms.xmpp-settings.fields.jid.label": "Account JID",
+  "forms.xmpp-settings.fields.message.label": "Message template ({name} {hash} {size})",
+  "forms.xmpp-settings.fields.password.label": "Password (leave blank to keep)",
+  "forms.xmpp-settings.fields.port.label": "Server port (0 = 5222)",
+  "forms.xmpp-settings.fields.to.label": "Recipient JID",
+  "forms.xmpp-settings.fields.to.placeholder": "/data/new",
+  "forms.xmpp-settings.fields.useTLS.label": "Use TLS",
+  "forms.xmpp-settings.title": "XMPP notifications",
+  "pages.notify.title": "XMPP",
+  "panels.xmpp-settings.title": "XMPP"
+}
